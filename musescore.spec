@@ -10,8 +10,8 @@
 
 Summary:	Linux MusE Score Typesetter
 Name:		musescore
-Version:		4.7.1
-Release:	%{?beta:0.%{beta}.}2
+Version:		4.7.8
+Release:	%{?beta:0.%{beta}.}1
 # rtf2html is LGPLv2+
 # paper4.png paper5.png are LGPLv3
 # the rest is GPLv2
