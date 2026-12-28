@@ -1,5 +1,8 @@
 # https://bugreports.qt.io/browse/QTBUG-73834
 %global	_disable_lto 1
+# These MuseApi modules are C++ types registered by the application.
+# Extension scripts import them, but they are not installed QML modules.
+%global __requires_exclude ^qml\\(MuseApi\\.(Engraving|Extensions|Interactive|Log|Theme)\\)$
 
 %define		srcname MuseScore
 %define		shortname mscore
